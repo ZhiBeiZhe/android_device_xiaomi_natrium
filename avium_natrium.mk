@@ -18,8 +18,6 @@
 $(call inherit-product, device/xiaomi/natrium/device.mk)
 
 # Inherit some common avium stuff.
-$(call inherit-product, vendor/avium/config/common_full_phone.mk)
-
 $(call inherit-product, vendor/avium/config/avium.mk)
 
 # Device identifier. This must come after all inclusions
