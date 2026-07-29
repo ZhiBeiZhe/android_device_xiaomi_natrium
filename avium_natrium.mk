@@ -34,7 +34,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=Xiaomi/natrium/natrium:15/AOSP/release-keys
 
 # AVIUM
-AVIUM_BUILDTYPE := Unoffical
+AVIUM_BUILDTYPE := Unofficial
 AVIUM_VERSION_APPEND_TIME_OF_DAY := false
 WITH_GMS := true
 GMS_TYPE := CORE
